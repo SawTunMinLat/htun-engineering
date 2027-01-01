@@ -1,3 +1,5 @@
+import ContactForm from "./components/ContactForm";
+
 const services = [
   {
     title: "PLC & HMI Engineering",
@@ -234,59 +236,7 @@ export default function HomePage() {
               </div>
             </div>
 
-            <form
-              action="https://api.web3forms.com/submit"
-              method="POST"
-              className="bg-white p-6 rounded-xl border border-slate-200 shadow-sm space-y-4"
-            >
-              <input
-                type="hidden"
-                name="access_key"
-                value="YOUR_WEB3FORMS_ACCESS_KEY"
-              />
-              <div>
-                <label className="block text-sm font-medium text-slate-700 mb-1">
-                  Name / Company
-                </label>
-                <input
-                  type="text"
-                  name="name"
-                  required
-                  placeholder="Your name or company"
-                  className="w-full rounded-lg border border-slate-300 px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-[#0f2b66]"
-                />
-              </div>
-              <div>
-                <label className="block text-sm font-medium text-slate-700 mb-1">
-                  Email
-                </label>
-                <input
-                  type="email"
-                  name="email"
-                  required
-                  placeholder="name@company.com"
-                  className="w-full rounded-lg border border-slate-300 px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-[#0f2b66]"
-                />
-              </div>
-              <div>
-                <label className="block text-sm font-medium text-slate-700 mb-1">
-                  Inquiry Details
-                </label>
-                <textarea
-                  name="message"
-                  rows={4}
-                  required
-                  placeholder="Machine model, PLC/HMI, issue, or project scope..."
-                  className="w-full rounded-lg border border-slate-300 px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-[#0f2b66]"
-                />
-              </div>
-              <button
-                type="submit"
-                className="w-full bg-[#0f2b66] hover:bg-[#0b1f4d] text-white font-semibold py-2.5 rounded-lg text-sm transition"
-              >
-                Send Inquiry
-              </button>
-            </form>
+            <ContactForm />
           </div>
         </section>
       </main>
